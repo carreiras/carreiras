@@ -1,16 +1,32 @@
-### Hi there 👋
+# Olá, eu sou o Ewerton Carreira 👨🏻‍💻
 
-<!--
-**carreiras/carreiras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor de Sistemas • Engenheiro de Software • Engenheiro de IA**<br>
+📍 São Paulo, SP
 
-Here are some ideas to get you started:
+Construo software há mais de 30 anos, atuando como engenheiro especialista,
+arquiteto de soluções e tech lead. Hoje uno engenharia de software, IA
+generativa e segurança desde o desenho da solução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 No que trabalho
+
+- 🤖 LLMs, agentes de IA, MCP e automação de fluxos com IA
+- 🏗️ Arquitetura de soluções, microsserviços e APIs REST
+- 🔐 Security by Design, Threat Modeling (STRIDE), SSDLC, LGPD e PCI DSS
+- 🧑‍🏫 Liderança técnica e mentoria
+
+## 🛠️ Tecnologias
+
+**Linguagens:** Java · Kotlin · Go · Node.js · Python<br>
+**Frameworks e práticas:** Spring Boot · Spring AI · TDD · SOLID<br>
+**Cloud e infra:** AWS · Azure · Kubernetes · Docker
+
+## 🎓 Formação
+
+- MBA em Engenharia de Software
+- Pós em Engenharia de Software com IA (UNIPDS), em andamento
+- Pós em Inteligência Artificial (Faculdade Líbano), em andamento
+- Pós em Desenvolvimento Web Full-Stack
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/ewerton-carreira-dev/)
