@@ -3,9 +3,10 @@
 **Desenvolvedor de Sistemas • Engenheiro de Software • Engenheiro de IA**<br>
 📍 São Paulo, SP
 
-Construo software há mais de 30 anos, atuando como engenheiro especialista,
-arquiteto de soluções e tech lead. Hoje uno engenharia de software, IA
-generativa e segurança desde o desenho da solução.
+Desenvolvo sistemas há mais de 30 anos, e é essa a base da minha carreira: construir,
+integrar e evoluir aplicações que sustentam o negócio no dia a dia. Ao longo do caminho,
+atuei também como engenheiro especialista, arquiteto de soluções e tech lead. Hoje levo
+essa experiência para a IA generativa, com segurança desde o desenho da solução.
 
 ## 🚀 No que trabalho
 
