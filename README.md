@@ -10,7 +10,7 @@ generativa e segurança desde o desenho da solução.
 ## 🚀 No que trabalho
 
 - 🤖 LLMs, agentes de IA, MCP e automação de fluxos com IA
-- 🏗️ Arquitetura de soluções, microsserviços e APIs REST
+- 🏗️ Arquitetura e engenharia de soluções, microsserviços e APIs REST
 - 🔐 Security by Design, Threat Modeling (STRIDE), SSDLC, LGPD e PCI DSS
 - 🧑‍🏫 Liderança técnica e mentoria
 
